@@ -1,4 +1,4 @@
-// C:\Users\Sambo\Downloads\menu\menu\menu\lucid\lucid_mm2.lua
+
 -- Lua / lucid_mm2.lua / Roblox Client / x64 / Murder Mystery 2
 -- Full exploit suite powered by WindUI: Character, Teleport, ESP, Aimbot, Autofarm (Anti-Kick Segmented).
 
